@@ -25,6 +25,10 @@ Xu Shen, Zhen Tan, Song Wang, Pingjun Hong, <b>Rui Miao</b>, Xin Wang, Tianlong 
 Ruxue Shi, Yili Wang, Mengnan Du, Qinggang Zhang, <b>Rui Miao</b>, Yixin Liu, Xin Wang.<br />
 <i>Arxiv, 2026.</i><br /></li>
 
+<li>Purified OPSD: On-Policy Self-Distillation Without Losing How to Think<br />
+Zhanming Shen, Jintao Tong, Shaotian Yan, Chen Shen, Hao Chen, Wentao Ye, Xiaomeng Hu, <b>Rui Miao</b>, Haobo Wang, Junbo Zhao, Gang Chen, Jieping Ye.<br />
+<i>Arxiv, 2026.</i><br /></li>
+
 </ul>
 
 Conference/Journal Papers (* indicates equal contributions)
