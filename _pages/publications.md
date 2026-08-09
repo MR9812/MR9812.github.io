@@ -29,6 +29,10 @@ Ruxue Shi, Yili Wang, Mengnan Du, Qinggang Zhang, <b>Rui Miao</b>, Yixin Liu, Xi
 Zhanming Shen, Jintao Tong, Shaotian Yan, Chen Shen, Hao Chen, Wentao Ye, Xiaomeng Hu, <b>Rui Miao</b>, Haobo Wang, Junbo Zhao, Gang Chen, Jieping Ye.<br />
 <i>Arxiv, 2026.</i><br /></li>
 
+<li>When Refusal Looks Safe: The Refusal-Cue Shortcut in Safety Guard Models<br />
+Yu Feng, Chunting Zang, Chen Shen, <b>Rui Miao</b>, Ge Teng, Weidong Cai, Jieping Ye.<br />
+<i>Arxiv, 2026.</i><br /></li>
+
 </ul>
 
 Conference/Journal Papers (* indicates equal contributions)
