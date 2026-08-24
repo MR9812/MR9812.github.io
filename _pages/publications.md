@@ -21,10 +21,6 @@ Bing Wang, Shaotian Yan, Chen Shen, kaiyuan liu, Sinan Fan, Ximing Li, <b>Rui Mi
 Xu Shen, Zhen Tan, Song Wang, Pingjun Hong, <b>Rui Miao</b>, Xin Wang, Tianlong Chen.<br />
 <i>Arxiv, 2026.</i><br /></li>
 
-<li>SAIGuard: Communication-State Simulation for Proactive Defense of LLM Multi-Agent Systems<br />
-Ruxue Shi, Yili Wang, Mengnan Du, Qinggang Zhang, <b>Rui Miao</b>, Yixin Liu, Xin Wang.<br />
-<i>Arxiv, 2026.</i><br /></li>
-
 <li>Purified OPSD: On-Policy Self-Distillation Without Losing How to Think<br />
 Zhanming Shen, Jintao Tong, Shaotian Yan, Chen Shen, Hao Chen, Wentao Ye, Xiaomeng Hu, <b>Rui Miao</b>, Haobo Wang, Junbo Zhao, Gang Chen, Jieping Ye.<br />
 <i>Arxiv, 2026.</i><br /></li>
@@ -40,6 +36,10 @@ Conference/Journal Papers (* indicates equal contributions)
 <ul>
 
 <font size="6"><b>2026</b></font><br />
+
+<li>SAIGuard: Communication-State Simulation for Proactive Defense of LLM Multi-Agent Systems<br />
+Ruxue Shi, Yili Wang, Mengnan Du, Qinggang Zhang, <b>Rui Miao</b>, Yixin Liu, Xin Wang.<br />
+<i>EMNLP 2026 Findings.</i><br /></li>
 
 <li>Raising the bar in graph ood generalization: Invariant learning beyond explicit environment modeling<br />
 Xu Shen, Yixin Liu, Yili Wang, <b>Rui Miao</b>, Yiwei Dai, Shirui Pan, Yi Chang, Xin Wang.<br />
