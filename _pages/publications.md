@@ -13,20 +13,20 @@ Preprint
 ======
 <ul>
 
-<li>Backtracking When It Strays: Mitigating Dual Exposure Biases in LLM Reasoning Distillation<br />
-Bing Wang, Shaotian Yan, Chen Shen, kaiyuan liu, Sinan Fan, Ximing Li, <b>Rui Miao</b>, Xiaosong Yuan, Zhanming Shen, Jieping Ye.<br />
+<li>TRACESTEER: Trace Driven Activation Steering for Hallucination Mitigation in Diffusion Language Models<br />
+Xin Zhang, Yili Wang, Yue Tan, Xin He, <b>Rui Miao</b>, Yixin Liu, Yi Chang, Xin Wang.<br />
+<i>Arxiv, 2026.</i><br /></li>
+
+<li>When Refusal Looks Safe: The Refusal-Cue Shortcut in Safety Guard Models<br />
+Yu Feng, Chunting Zang, Chen Shen, <b>Rui Miao</b>, Ge Teng, Weidong Cai, Jieping Ye.<br />
 <i>Arxiv, 2026.</i><br /></li>
 
 <li>Detecting Unfaithful Chain-of-Thought via Circuit-Guided Internal-External Discrepancy<br />
 Xu Shen, Zhen Tan, Song Wang, Pingjun Hong, <b>Rui Miao</b>, Xin Wang, Tianlong Chen.<br />
 <i>Arxiv, 2026.</i><br /></li>
 
-<li>Purified OPSD: On-Policy Self-Distillation Without Losing How to Think<br />
-Zhanming Shen, Jintao Tong, Shaotian Yan, Chen Shen, Hao Chen, Wentao Ye, Xiaomeng Hu, <b>Rui Miao</b>, Haobo Wang, Junbo Zhao, Gang Chen, Jieping Ye.<br />
-<i>Arxiv, 2026.</i><br /></li>
-
-<li>When Refusal Looks Safe: The Refusal-Cue Shortcut in Safety Guard Models<br />
-Yu Feng, Chunting Zang, Chen Shen, <b>Rui Miao</b>, Ge Teng, Weidong Cai, Jieping Ye.<br />
+<li>Backtracking When It Strays: Mitigating Dual Exposure Biases in LLM Reasoning Distillation<br />
+Bing Wang, Shaotian Yan, Chen Shen, kaiyuan liu, Sinan Fan, Ximing Li, <b>Rui Miao</b>, Xiaosong Yuan, Zhanming Shen, Jieping Ye.<br />
 <i>Arxiv, 2026.</i><br /></li>
 
 </ul>
@@ -36,6 +36,14 @@ Conference/Journal Papers (* indicates equal contributions)
 <ul>
 
 <font size="6"><b>2026</b></font><br />
+
+<li>FairGDA: Source-Free Graph Domain Adaptation for Group Fairness<br />
+Xin Zhang, <b>Rui Miao</b>, Xu Shen, Yili Wang, Yiwei Dai, Enyan Dai, Xin Wang.<br />
+<i>Pattern Recognition, 2026.</i><br /></li>
+
+<li>Purified OPSD: On-Policy Self-Distillation Without Losing How to Think<br />
+Zhanming Shen, Jintao Tong, Shaotian Yan, Chen Shen, Hao Chen, Wentao Ye, Xiaomeng Hu, <b>Rui Miao</b>, Haobo Wang, Junbo Zhao, Gang Chen, Jieping Ye.<br />
+<i>KDD, 2027.</i><br /></li>
 
 <li>SAIGuard: Communication-State Simulation for Proactive Defense of LLM Multi-Agent Systems<br />
 Ruxue Shi, Yili Wang, Mengnan Du, Qinggang Zhang, <b>Rui Miao</b>, Yixin Liu, Xin Wang.<br />
