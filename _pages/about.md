@@ -13,6 +13,12 @@ My research interests center on the safety, interpretability, and efficiency of 
 
 News
 ======
+**2026.11:** One co-author paper on Graph Fairness accepted by Pattern Recognition.
+
+**2026.11:** One co-author paper on OPSD (On Policy Self-Distillation) accepted by KDD 2027.
+
+**2026.08:** One co-author paper on Multi-agent System Safeguarding accepted by EMNLP 2026.
+
 **2026.06:** One co-author paper on Graph OOD generalization accepted by TPAMI.
 
 **2026.05:** One co-author paper on Misinformation Detection accepted by KDD 2026.
