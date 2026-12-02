@@ -17,10 +17,6 @@ Preprint
 Xin Zhang, Yili Wang, Yue Tan, Xin He, <b>Rui Miao</b>, Yixin Liu, Yi Chang, Xin Wang.<br />
 <i>Arxiv, 2026.</i><br /></li>
 
-<li>When Refusal Looks Safe: The Refusal-Cue Shortcut in Safety Guard Models<br />
-Yu Feng, Chunting Zang, Chen Shen, <b>Rui Miao</b>, Ge Teng, Weidong Cai, Jieping Ye.<br />
-<i>Arxiv, 2026.</i><br /></li>
-
 <li>Detecting Unfaithful Chain-of-Thought via Circuit-Guided Internal-External Discrepancy<br />
 Xu Shen, Zhen Tan, Song Wang, Pingjun Hong, <b>Rui Miao</b>, Xin Wang, Tianlong Chen.<br />
 <i>Arxiv, 2026.</i><br /></li>
@@ -36,6 +32,14 @@ Conference/Journal Papers (* indicates equal contributions)
 <ul>
 
 <font size="6"><b>2026</b></font><br />
+
+<li>Why Should LLMs Ask? Interactive Calibration for Machine Theory of Mind<br />
+Chunhui Zhang, Lizhong Ding, Pengqi Li, Jinxu Huang, Peng Yang, <b>Rui Miao</b>, Jiarun Fu, Yuhan Guo, Yujin Gao, Guoren Wang.<br />
+<i>AAAI, 2027.</i><br /></li>
+
+<li>When Refusal Looks Safe: The Refusal-Cue Shortcut in Safety Guard Models<br />
+Yu Feng, Chunting Zang, Chen Shen, <b>Rui Miao</b>, Ge Teng, Weidong Cai, Jieping Ye.<br />
+<i>AAAI, 2027.</i><br /></li>
 
 <li>FairGDA: Source-Free Graph Domain Adaptation for Group Fairness<br />
 Xin Zhang, <b>Rui Miao</b>, Xu Shen, Yili Wang, Yiwei Dai, Enyan Dai, Xin Wang.<br />
