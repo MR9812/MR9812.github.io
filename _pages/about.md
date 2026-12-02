@@ -13,6 +13,8 @@ My research interests center on the safety, interpretability, and efficiency of 
 
 News
 ======
+**2026.12:** Two co-authored papers accepted at AAAI 2027, on Machine Theory of Mind and Safety Guard Models.
+
 **2026.11:** One co-author paper on Graph Fairness accepted by Pattern Recognition.
 
 **2026.11:** One co-author paper on OPSD (On Policy Self-Distillation) accepted by KDD 2027.
